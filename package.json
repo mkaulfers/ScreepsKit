@@ -1,0 +1,17 @@
+{
+  "name": "screepskit-maintenance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Maintenance tooling for the ScreepsKit Swift package",
+  "scripts": {
+    "generate-bindings": "node Scripts/generate-bindings.mjs",
+    "lint": "node Scripts/generate-bindings.mjs --check",
+    "test": "swift test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/screeps": "^3.3.8",
+    "typescript": "^5.9.3"
+  }
+}
